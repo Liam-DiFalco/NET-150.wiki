@@ -1,4 +1,4 @@
-# This is for my NET-150 class at Champlain
+# This is for NET-150
 
 ### Labs
 * [[Lab1]]
