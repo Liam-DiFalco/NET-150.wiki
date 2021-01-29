@@ -4,10 +4,10 @@ Using our personal Computers we had to test a few very basic networking tools th
 
 ## Commands
 
-Ipconfig
-Ipconfig /all
-Ping
-Tracert
+Ipconfig,
+Ipconfig /all,
+Ping,
+Tracert,
 Nslookup
 
 ## Lab submission
