@@ -2,6 +2,6 @@
 
 **Questions for Wiki:**
 
-* How to configure a PC in Packet Tracer.
+* How to configure a PC in Packet Tracer: 
 * How to connect a PC to a switch in Packet Tracer.
 * Using basic command on a PC in Packet Tracer.
