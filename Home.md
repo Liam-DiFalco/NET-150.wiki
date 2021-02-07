@@ -1,5 +1,5 @@
 # This is for NET-150
 
 ### Labs
-* [[Lab1]]
-* [[Lab2]]
+* [[Lab1-1]]
+* [[Lab2-1]]
