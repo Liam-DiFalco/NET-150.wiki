@@ -8,4 +8,4 @@ Using the tool "Cisco Packet Tracer" we had to simulate a LAN with 2 computers a
 
 ## Lab Submission
 
-* [[Lab2_2 Submission]]
+* [[Lab2_1 Submission]]
