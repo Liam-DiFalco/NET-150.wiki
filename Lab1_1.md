@@ -12,4 +12,4 @@ Nslookup
 
 ## Lab submission
 
-* [[Lab1_1 Submission]]
+* [[Lab1 Submission]]
