@@ -3,3 +3,7 @@
 ## Cisco Commands
 
 [[Cisco/CLI Commands]]
+
+## Questions
+
+* What were some useful Packet Tracer Tips/Tricks you pick up
