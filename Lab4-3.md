@@ -1,6 +1,6 @@
 # Brief
 
-Using Cisco Packet Tracer to Simulate ARP requests and 
+Using Cisco Packet Tracer to Simulate 2 different networks connected via a router
 ## Commands (Command Prompt)
 ```
 * Ping
@@ -10,4 +10,4 @@ Using Cisco Packet Tracer to Simulate ARP requests and
 
 ## Lab Submission
 
-* [[Lab4-2 Submission]]
+* [[Lab4-3 Submission]]
