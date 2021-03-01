@@ -1,5 +1,8 @@
 [Lab5-1 Submission ](https://docs.google.com/document/d/1QQGTekxXntX_xId0vKthFzr0cz8rwLC0fnHtpR8LfmM/edit?usp=sharing)
 
+## Cisco Commands
+[[Cisco/CLI Commands]]
+
 ## Questions
 
 * **How did you connect to the edge router?**:I found the correct router with enough ports for all three Workstations and allows me to edit its default gateway. Then is had to use the CLI to turn on each individual port.
