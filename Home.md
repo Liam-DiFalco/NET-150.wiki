@@ -9,5 +9,6 @@
 * [[Lab4-2]]
 * [[Lab4-3]]
 * [[Lab5-1]]
+* [[Lab6-2]]
 ### Cisco Commands
 [[Cisco/CLI Commands]]
